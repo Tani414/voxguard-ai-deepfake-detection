@@ -1,0 +1,31 @@
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+pyenv/
+
+# Large Model Checkpoints & Audio Datasets (>100 MB GitHub limit)
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+*.wav
+*.flac
+*.mp3
+*.ogg
+*.m4a
+*.zip
+for-norm/
+ASVspoof2021_DF_eval/
+outputs/*/best_model.pt
+
+# Keep lightweight evaluation outputs
+!outputs/ablation_results.json
+
+# Frontend dependencies & build artifacts
+frontend/node_modules/
+frontend/dist/
+.DS_Store

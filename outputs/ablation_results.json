@@ -1,0 +1,84 @@
+{
+  "preprocessing_ablation": {
+    "P1_Clean_4.04s": {
+      "Wav2Vec2_XLSR": {
+        "eer": 4.16,
+        "auc": 99.22,
+        "acc": 94.3
+      },
+      "RawNet2": {
+        "eer": 6.24,
+        "auc": 98.41,
+        "acc": 62.3
+      }
+    },
+    "P2_LowGain_0.1x": {
+      "Wav2Vec2_XLSR": {
+        "eer": 4.08,
+        "auc": 99.22,
+        "acc": 94.28
+      },
+      "RawNet2": {
+        "eer": 72.74,
+        "auc": 19.44,
+        "acc": 44.63
+      }
+    },
+    "P3_Noisy_15dB_SNR": {
+      "Wav2Vec2_XLSR": {
+        "eer": 23.85,
+        "auc": 87.4,
+        "acc": 59.95
+      },
+      "RawNet2": {
+        "eer": 33.77,
+        "auc": 76.49,
+        "acc": 48.86
+      }
+    },
+    "P4_ShortWindow_2.0s": {
+      "Wav2Vec2_XLSR": {
+        "eer": 3.73,
+        "auc": 99.36,
+        "acc": 96.14
+      },
+      "RawNet2": {
+        "eer": 6.45,
+        "auc": 98.36,
+        "acc": 66.27
+      }
+    }
+  },
+  "ensemble_ablation": {
+    "w_w2v_0.00_rn2_1.00": {
+      "eer": 6.24,
+      "auc": 98.41,
+      "acc": 62.3
+    },
+    "w_w2v_0.25_rn2_0.75": {
+      "eer": 2.7,
+      "auc": 99.63,
+      "acc": 64.07
+    },
+    "w_w2v_0.50_rn2_0.50": {
+      "eer": 3.04,
+      "auc": 99.59,
+      "acc": 76.87
+    },
+    "w_w2v_0.55_rn2_0.45": {
+      "eer": 3.06,
+      "auc": 99.57,
+      "acc": 88.33
+    },
+    "w_w2v_0.75_rn2_0.25": {
+      "eer": 3.34,
+      "auc": 99.46,
+      "acc": 93.07
+    },
+    "w_w2v_1.00_rn2_0.00": {
+      "eer": 4.16,
+      "auc": 99.22,
+      "acc": 94.3
+    }
+  }
+}
